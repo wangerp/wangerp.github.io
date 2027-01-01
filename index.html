@@ -89,6 +89,15 @@
   }
   .section-note{font-size:13.5px;color:var(--ink-2);margin:-14px 0 22px}
 
+  /* ---------- 读书与思考 ---------- */
+  .reading{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+  .reading-text{flex:1 1 320px}
+  .reading-text p{font-size:15px;color:var(--ink-2)}
+  .reading-text p+p{margin-top:12px}
+  .qr{flex:0 0 auto;margin:0;text-align:center}
+  .qr img{display:block;width:200px;height:200px;border:1px solid var(--line);border-radius:10px;padding:8px;background:#fff}
+  .qr figcaption{font-size:13px;color:var(--ink-2);margin-top:8px}
+
   /* ---------- 方法论 ---------- */
   .steps{counter-reset:s;display:grid;gap:16px}
   .step{display:grid;grid-template-columns:32px 1fr;gap:14px;align-items:start}
@@ -122,6 +131,8 @@
     section{padding:40px 0}
     .case dl{grid-template-columns:1fr;gap:2px 0}
     .case dt{margin-top:10px}
+    .reading{justify-content:center}
+    .qr img{width:180px;height:180px}
   }
   @media print{
     header,section{padding:20px 0}
@@ -145,6 +156,7 @@
       12 年 IT 从业经验，长期聚焦企业信息化与金蝶 ERP 交付。具备 Java 开发背景，熟悉预算、供应链、生产制造、
       费用核算、应收应付、出纳、发票、银企互联等模块；有商务美签与北美项目现场交付经历；
       熟练使用 AI 工具开展金蝶 ERP 产品二开与排错。以项目范围、成本、风险与验收为抓手，推动项目按计划落地。
+      工作之外爱读书、爱思考，运营公众号「好好好书」。
     </p>
     <div class="facts">
       <span class="fact">12 年 IT 从业经验</span>
@@ -152,6 +164,8 @@
       <span class="fact">财务 / 供应链 / 生产制造</span>
       <span class="fact">中国 &amp; 北美交付经历</span>
       <span class="fact">商务美签</span>
+      <span class="fact">爱读书 · 爱思考</span>
+      <span class="fact">公众号「好好好书」</span>
     </div>
     <div class="cta">
       <a class="btn primary" href="#contact">联系我</a>
@@ -418,7 +432,22 @@
     </div>
   </section>
 
-  <!-- ============ 5. 教育背景与资质 ============ -->
+  <!-- ============ 5. 读书与思考 ============ -->
+  <section id="reading">
+    <h2>读书与思考</h2>
+    <div class="reading">
+      <div class="reading-text">
+        <p>工作之外，我是一个爱读书、爱思考的人。持续阅读让我保持对世界的好奇，也习惯把书里的观点和项目实践相互印证：既要低头把事做成，也要抬头想清楚为什么做、怎样做得更好。</p>
+        <p>我运营着自己的公众号「好好好书」，记录读书笔记、学习心得以及对工作与生活的思考。欢迎扫码关注，也欢迎通过公众号或邮件与我交流。</p>
+      </div>
+      <figure class="qr">
+        <img src="wechat-qr.jpg" alt="微信公众号「好好好书」二维码" width="200" height="200" loading="lazy">
+        <figcaption>微信公众号 · 好好好书</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 6. 教育背景与资质 ============ -->
   <section id="credentials">
     <h2>教育背景与资质</h2>
     <div class="tags">
@@ -436,10 +465,10 @@
     <div class="resume-box">
       <div>
         <h3>完整版简历</h3>
-        <p>含完整工作经历、项目明细与技能清单；本页已做脱敏处理，联系方式与公司名称不公开。</p>
+        <p>含完整工作经历、项目明细与技能清单；可发邮件至 <a href="mailto:wangdongdongcool@outlook.com">wangdongdongcool@outlook.com</a> 获取完整简历及其他联系方式。</p>
       </div>
       <div class="cta" style="margin:0">
-        <a class="btn primary" href="#contact">联系获取</a>
+        <a class="btn primary" href="mailto:wangdongdongcool@outlook.com?subject=%E8%8E%B7%E5%8F%96%E5%AE%8C%E6%95%B4%E7%AE%80%E5%8E%86">邮件获取简历</a>
       </div>
     </div>
   </section>
@@ -457,7 +486,8 @@
         Skilled at using AI tools for ERP customization and troubleshooting.
       </p>
       <p style="margin-top:12px">
-        Contact: <a href="https://github.com/wangerp">github.com/wangerp</a>
+        Email: <a href="mailto:wangdongdongcool@outlook.com">wangdongdongcool@outlook.com</a><br>
+        GitHub: <a href="https://github.com/wangerp">github.com/wangerp</a> &nbsp;·&nbsp; WeChat Official Account: 好好好书
       </p>
     </div>
   </section>
@@ -466,9 +496,11 @@
   <section id="contact">
     <h2>联系方式</h2>
     <div class="contact">
+      <div><span>EMAIL</span><a href="mailto:wangdongdongcool@outlook.com">wangdongdongcool@outlook.com</a></div>
       <div><span>GITHUB</span><a href="https://github.com/wangerp">github.com/wangerp</a></div>
+      <div><span>WECHAT 公众号</span>好好好书（见上方二维码）</div>
       <div><span>LOCATION</span>南京 · 可接受出差与海外现场交付</div>
-      <div><span>PHONE / EMAIL</span><span class="muted">已脱敏，完整简历可通过 GitHub 联系获取</span></div>
+      <div><span>其他联系方式</span><span class="muted">电话等其他联系方式可发邮件获取</span></div>
     </div>
   </section>
 
